@@ -43,7 +43,7 @@ TaskFlow is a production-grade task management platform designed to help individ
 - **Comments/Notes** — Log updates and notes directly on tasks with timestamps
 - **Priority Tagging** — Low, Medium, High with color-coded glow badges
 - **Overdue Detection** — Automatic badge and countdown showing days overdue or remaining
-- **Undo Delete** — 5-second undo window after deleting a task
+- **Undo Delete** — 5-second undo window after deleting  task
 
 ### UX & Productivity
 - **AI Task Generator** — Describe a goal, Claude AI breaks it into structured tasks automatically
